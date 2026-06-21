@@ -30,9 +30,9 @@ export default function Experience()
         const targetZ = baseZ
 
         // 平滑过渡
-        sceneRef.current.rotation.x += (targetX - sceneRef.current.rotation.x) * 0.5
-        sceneRef.current.rotation.y += (targetY - sceneRef.current.rotation.y) * 0.5
-        sceneRef.current.rotation.z += (targetZ - sceneRef.current.rotation.z) * 0.5
+        sceneRef.current.rotation.x += (targetX - sceneRef.current.rotation.x) * 0.3
+        sceneRef.current.rotation.y += (targetY - sceneRef.current.rotation.y) * 0.3
+        sceneRef.current.rotation.z += (targetZ - sceneRef.current.rotation.z) * 0.3
 
     })
 
