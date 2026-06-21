@@ -1,3 +1,3 @@
-使用 React Three Fiber 制作的 3D 文字场景。
+3D 文字。
 
 ![preview](./preview/preview.png)
